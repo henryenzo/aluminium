@@ -542,7 +542,7 @@ def cmd_ajouter(args):
     if args.tonalite:
         infos["tonalite"] = args.tonalite
     if args.bpm:
-        infos["bpm"] = args.bpm
+        infos["bpm"] = int(args.bpm) if args.bpm.is_integer() else args.bpm
     save_json(folder / "infos.json", infos)
     separate(folder)
     analyse(folder)

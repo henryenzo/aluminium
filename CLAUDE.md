@@ -69,7 +69,7 @@ uv run outils/aluminium.py preparer with-me  # ou seulement certaines
 - les accords, seulement si `accords.json` est absent.
 
 La commande est idempotente : relance-la après une coupure.
-Lance-la **en arrière-plan** : la séparation prend environ 1 min par morceau sur un Mac Apple Silicon (MPS), et plusieurs minutes par morceau sur le processeur d'un PC.
+Lance-la **en arrière-plan** : elle prend environ 4 min par morceau sur un Mac Apple Silicon (MPS, téléchargement compris), et sans doute plus sur le processeur d'un PC.
 Vérifie ensuite avec `uv run outils/aluminium.py etat` : tout doit être à « oui » et les pistes à 6/6.
 
 ## 3. Ajouter une chanson (procédure complète)

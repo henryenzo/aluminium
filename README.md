@@ -63,7 +63,7 @@ uv run outils/aluminium.py preparer
 Pour chaque chanson, cela télécharge la version studio, sépare les 6 pistes et récupère les paroles. Les accords et les tonalités sont déjà dans le dépôt, donc ils ne sont pas recalculés.
 
 - Le premier lancement télécharge l'environnement (~1,5 Go, PyTorch compris) et le modèle demucs (~80 Mo).
-- La séparation prend environ 1 min par morceau sur un Mac M1/M2. Sur un PC sans carte graphique NVIDIA configurée, elle tourne sur le processeur et prend plusieurs minutes par morceau.
+- Compte environ 4 min par morceau sur un Mac Apple Silicon (téléchargement compris). Sur un PC sans carte graphique NVIDIA configurée, la séparation tourne sur le processeur et prend probablement plus longtemps : prévois une soirée pour les 9 titres.
 - Au total, environ 460 Mo pour les 9 titres.
 
 Pour voir où on en est :
@@ -80,6 +80,7 @@ Deux façons de l'ouvrir :
 
 - **en ligne** (presets partagés entre nous) : https://claude.ai/artifact/GdNjuSiEFCkhr9MJSsuJug. Le propriétaire doit te l'avoir partagé, avec un accès « Contributeur » pour enregistrer des presets ;
 - **en local** : ouvre `interface/index.html` dans Chrome ou Edge. Les presets restent alors sur cet ordinateur. Exporte-les et importe-les via « Plus ▾ » pour les échanger.
+  Si le changement de tonalité ne se charge pas en ouvrant le fichier directement, sers le dossier avec `uv run --no-project python -m http.server 8765 --bind 127.0.0.1`, puis ouvre http://127.0.0.1:8765/interface/index.html.
 
 Clique **Choisir le dossier Aluminium** et sélectionne le dossier du dépôt (ou son sous-dossier `chansons`), ou glisse-dépose-le sur la page.
 Le navigateur dit « importer », mais rien n'est envoyé : tout est lu localement. Il faut rechoisir le dossier à chaque ouverture.
