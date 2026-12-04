@@ -1,0 +1,41 @@
+{
+  "ordre": 5,
+  "titre": "BURN IT DOWN",
+  "artiste": "Linkin Park",
+  "album": "Living Things",
+  "annee": 2012,
+  "youtube": "vIOO_7DLr3M",
+  "duree": 230.25,
+  "mesure": "4/4",
+  "tonalite": "Am",
+  "bpm": 110,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 4534651,
+    "album": "Living Things (Deluxe Edition)",
+    "duree": 230.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "Am",
+    "confiance": 0.724,
+    "alternatives": [
+      "Dm",
+      "C"
+    ],
+    "accordage_cents": 3.0,
+    "bpm": 112.3
+  }
+}

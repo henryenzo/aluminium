@@ -1,0 +1,41 @@
+{
+  "ordre": 9,
+  "titre": "Complicated",
+  "artiste": "Avril Lavigne",
+  "album": "Let Go",
+  "annee": 2002,
+  "youtube": "DTtb9rt1tnk",
+  "duree": 244.51,
+  "mesure": "4/4",
+  "tonalite": "F",
+  "bpm": 78,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 7830499,
+    "album": "Oh What A Feeling 3",
+    "duree": 245.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "F",
+    "confiance": 0.899,
+    "alternatives": [
+      "Dm",
+      "Bb"
+    ],
+    "accordage_cents": 0.0,
+    "bpm": 78.3
+  }
+}

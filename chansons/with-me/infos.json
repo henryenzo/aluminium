@@ -1,0 +1,41 @@
+{
+  "ordre": 2,
+  "titre": "With Me",
+  "artiste": "Sum 41",
+  "album": "Underclass Hero",
+  "annee": 2007,
+  "youtube": "2sHBZ5KIqqo",
+  "duree": 291.36,
+  "mesure": "6/8",
+  "tonalite": "E",
+  "bpm": 58,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 4640664,
+    "album": "Underclass Hero (Japan Edition)",
+    "duree": 291.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "E",
+    "confiance": 0.947,
+    "alternatives": [
+      "B",
+      "Em"
+    ],
+    "accordage_cents": 6.0,
+    "bpm": 117.5
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "ordre": 1,
+  "titre": "Sovereign Light Café",
+  "artiste": "Keane",
+  "album": "Strangeland",
+  "annee": 2012,
+  "youtube": "SExNd_HrI-0",
+  "duree": 218.84,
+  "mesure": "4/4",
+  "tonalite": "B",
+  "bpm": 123,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 1041730,
+    "album": "Strangeland",
+    "duree": 219.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "B",
+    "confiance": 0.954,
+    "alternatives": [
+      "G#m",
+      "E"
+    ],
+    "accordage_cents": 1.0,
+    "bpm": 123.0
+  }
+}

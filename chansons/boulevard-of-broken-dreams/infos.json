@@ -1,0 +1,41 @@
+{
+  "ordre": 6,
+  "titre": "Boulevard of Broken Dreams",
+  "artiste": "Green Day",
+  "album": "American Idiot",
+  "annee": 2004,
+  "youtube": "FPrHuDvXEBw",
+  "duree": 261.27,
+  "mesure": "4/4",
+  "tonalite": "Fm",
+  "bpm": 83.5,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 7953279,
+    "album": "Presents American Idiot",
+    "duree": 261.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "Ab",
+    "confiance": 0.854,
+    "alternatives": [
+      "Fm",
+      "Eb"
+    ],
+    "accordage_cents": 5.0,
+    "bpm": 83.4
+  }
+}

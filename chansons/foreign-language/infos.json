@@ -1,0 +1,41 @@
+{
+  "ordre": 8,
+  "titre": "Foreign Language",
+  "artiste": "Nothing But Thieves",
+  "album": "Dead Club City",
+  "annee": 2023,
+  "youtube": "RcgF5arFZEU",
+  "duree": 234.27,
+  "mesure": "4/4",
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 8265628,
+    "album": "Dead Club City (Deluxe)",
+    "duree": 234.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "Am",
+    "confiance": 0.797,
+    "alternatives": [
+      "Em",
+      "C"
+    ],
+    "accordage_cents": 4.0,
+    "bpm": 161.5
+  },
+  "bpm": 164,
+  "tonalite": "Am"
+}

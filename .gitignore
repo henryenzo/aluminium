@@ -1,0 +1,33 @@
+# --- Audio et paroles : personnels, jamais dans le dépôt -------------------
+# Chacun les récupère chez soi avec : uv run outils/aluminium.py preparer
+chansons/*/original.*
+chansons/*/stems/
+chansons/*/paroles.lrc
+chansons/*/paroles.txt
+chansons/*/_demucs/
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aif
+*.aiff
+*.aac
+*.ogg
+*.opus
+*.webm
+
+# Prises et mixages (lourds) : seulement le dossier
+enregistrements/*
+!enregistrements/.gitkeep
+mix/*
+!mix/.gitkeep
+
+# Systèmes et outils
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/

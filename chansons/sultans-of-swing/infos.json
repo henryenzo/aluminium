@@ -1,0 +1,41 @@
+{
+  "ordre": 3,
+  "titre": "Sultans of Swing",
+  "artiste": "Dire Straits",
+  "album": "Dire Straits",
+  "annee": 1978,
+  "youtube": "cF3OWCYLLVQ",
+  "duree": 348.4,
+  "mesure": "4/4",
+  "tonalite": "Dm",
+  "bpm": 148,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 8002292,
+    "album": "Private Investigations: The Best Of Dire Straits & Mark Knopfler",
+    "duree": 349.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "F",
+    "confiance": 0.804,
+    "alternatives": [
+      "C",
+      "Am"
+    ],
+    "accordage_cents": 13.0,
+    "bpm": 99.4
+  }
+}

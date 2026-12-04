@@ -1,0 +1,41 @@
+{
+  "ordre": 4,
+  "titre": "CASTLE OF GLASS",
+  "artiste": "Linkin Park",
+  "album": "Living Things",
+  "annee": 2012,
+  "youtube": "x2umzqh8r4g",
+  "duree": 205.4,
+  "mesure": "4/4",
+  "tonalite": "C#m",
+  "bpm": 108,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 25107107,
+    "album": "LIVING THINGS (Édition Studio Masters)",
+    "duree": 205.426939
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "C#m",
+    "confiance": 0.842,
+    "alternatives": [
+      "Db",
+      "G#m"
+    ],
+    "accordage_cents": 0.0,
+    "bpm": 107.7
+  }
+}

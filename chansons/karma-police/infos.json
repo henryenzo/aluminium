@@ -1,0 +1,41 @@
+{
+  "ordre": 7,
+  "titre": "Karma Police",
+  "artiste": "Radiohead",
+  "album": "OK Computer",
+  "annee": 1997,
+  "youtube": "nbCOAPR33ME",
+  "duree": 261.43,
+  "mesure": "4/4",
+  "bpm": 75,
+  "paroles_source": {
+    "site": "lrclib.net",
+    "id": 4935846,
+    "album": "OK Computer: OKNOTOK 1997 2017 Disc 1",
+    "duree": 261.0
+  },
+  "fichiers": {
+    "original": "original.m4a",
+    "pistes": [
+      "bass",
+      "drums",
+      "guitar",
+      "other",
+      "piano",
+      "vocals"
+    ],
+    "paroles": "paroles.lrc",
+    "accords": "accords.json"
+  },
+  "analyse_auto": {
+    "tonalite": "D",
+    "confiance": 0.812,
+    "alternatives": [
+      "G",
+      "Em"
+    ],
+    "accordage_cents": 10.0,
+    "bpm": 152.0
+  },
+  "tonalite": "G"
+}
